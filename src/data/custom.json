@@ -1,0 +1,90 @@
+[
+  {
+    "id": "Emeryville-composting-01",
+    "city": "Emeryville",
+    "category": "Composting",
+    "title": "Curbside Green Bin Pickup",
+    "summary": "Emeryville collects organic waste curbside every week using the Green Bin program, available to all single-family homes and most multi-unit buildings.",
+    "details": [
+      "Accepted: egg cartons, soiled paper, food scraps, food service-ware, paper products- uncoated, paper towels and napkins, pizza boxes- greasy, yard waste and plant debris",
+      "Collection is weekly year-round, on your regular garbage day",
+      "Green Bins are provided by Waste Management of Alameda County"
+    ],
+    "sources": [
+      {
+        "title": "City of Emeryville — Environmental Services- Waste- Recycling- Compost",
+        "url": "https://www.emeryville.org/Services/Environmental-Services/Waste-Recycling-Compost"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-18",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "Emeryville-bike-01",
+    "city": "Emeryville",
+    "category": "bike infrastructure",
+    "title": "Emeryville - Shared Mobility",
+    "summary": "Emeryville has numerous options for shared micro-transport including a free e-bike share initiative through the Bay Wheels Bide Share program.",
+    "details": [
+      "Bay Wheels has a whole secret menu of hacks we're excited to share with you: Free e-bike rides. Extra bikes for non-member friends. Free hour-long trips. Cheaper ride zones. We'll cover the perks that will help you get the most out of a Bay Wheels membership.",
+      "Bay Wheels is facilitated through Lyft, e-bikes available at select locations"
+    ],
+    "sources": [
+      {
+        "title": "City of Emeryville — Shared Mobility",
+        "url": "https://www.emeryville.org/Services/Getting-Around-Emeryville/Shared-Mobility"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-18",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "Emeryville-EV charging-01",
+    "city": "Emeryville",
+    "category": "EV Charging",
+    "title": "Emeryville Public Charging Stations",
+    "summary": "Emeryville currently offers 55 public EV charging stations, with a total of 5 DC fast charging stations.",
+    "details": [
+      "best available resource to find detailed info on locations and specifications of charging stations is through plugshare.com"
+    ],
+    "sources": [
+      {
+        "title": "City of Emeryville — EV charging stations",
+        "url": "https://www.plugshare.com/directory/us/california/emeryville#:~:text=The%20city%20of%20Emeryville%20in,55%20Total%20Stations"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-18",
+      "method": "schema+spot+freshness"
+    }
+  },
+  {
+    "id": "Emeryville-Urban Tree Canopy-01",
+    "city": "Emeryville",
+    "category": "Urban Tree Canopy",
+    "title": "Urban Tree Canopy",
+    "summary": "City of Emeryville encourages the planting of climate resilient trees species for new development sites and property owners.",
+    "details": [
+      "In addition to a detailed list of species that includes name, details (comments column), stature, water use, and California native verification",
+      "the city also provides a tree planting calculator."
+    ],
+    "sources": [
+      {
+        "title": "City of Emeryville — Urban Forestry",
+        "url": "https://www.emeryville.org/Services/Environmental-Services/Urban-Forestry"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-07-18",
+      "method": "schema+spot+freshness"
+    }
+  }
+]
